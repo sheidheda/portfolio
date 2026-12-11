@@ -1,213 +1,985 @@
- <!DOCTYPE HTML>
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      try {
+        if (sessionStorage.getItem("faithful-introduced"))
+          document.documentElement.classList.add("returning");
+        sessionStorage.setItem("faithful-introduced", "1");
+      } catch {}
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ed8c35" />
+    <meta
+      name="description"
+      content="Faithful Ajah studies physics, builds predictive models and robots. Explore his work in machine learning, recommendation systems, and natural language processing."
+    />
+    <title>Faithful Ajah — Physics Researcher &amp; Data Scientist</title>
+    <link rel="icon" href="assets/headshot-avatar.webp" type="image/webp" />
+    <link
+      rel="preload"
+      href="assets/big-shoulders.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="preload" href="assets/hero-portrait.webp" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="portfolio.js" defer></script>
+    <script src="portrait.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#work">Skip to selected work</a>
+    <div class="loader" aria-hidden="true"><span>Faithful</span></div>
+    <main>
+      <section id="home" class="hero-shell" aria-labelledby="hero-name">
+        <div class="hero">
+          <div class="stage">
+            <a class="signature" href="#home"
+              ><img
+                src="assets/headshot-avatar.webp"
+                width="36"
+                height="36"
+                alt=""
+              />Faithful</a
+            >
+            <button
+              class="menu-button"
+              aria-controls="mobile-menu"
+              aria-expanded="false"
+              aria-label="Open navigation"
+            >
+              <i></i><i></i>
+            </button>
+            <div class="title-box">
+              <span class="code-tag" aria-hidden="true">&lt;h1&gt;</span>
+              <h1 id="hero-name" aria-label="Faithful Ajah">
+                <span>Faithful</span>
+              </h1>
+              <span class="code-tag end" aria-hidden="true">&lt;/h1&gt;</span>
+            </div>
+            <div class="portrait">
+              <img
+                id="turn"
+                src="assets/hero-portrait.webp"
+                width="1402"
+                height="1122"
+                alt="Illustrated portrait of Faithful Ajah in a charcoal jacket"
+                fetchpriority="high"
+              /><canvas aria-hidden="true"></canvas>
+            </div>
+            <div class="hero-copy">
+              <p class="eyebrow light-rule">
+                Physics researcher &amp; data scientist
+              </p>
+              <div class="hero-actions">
+                <a class="pill" href="#work"
+                  >View my work
+                  <span class="arrow" aria-hidden="true"
+                    ><svg
+                      class="icon-arrow"
+                      aria-hidden="true"
+                      focusable="false"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
+                      <path
+                        d="M3 12h17m-7-7 7 7-7 7"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      /></svg></span></a
+                ><a class="underlink" href="#contact">Get in touch</a>
+              </div>
+              <div class="award">
+                <span class="medal" aria-hidden="true">1ˢᵗ</span>
+                <p>
+                  First place · ALX Africa<br />Recommender System Competition
+                </p>
+              </div>
+            </div>
+          </div>
+          <aside class="panel" aria-label="Introduction and résumé">
+            <nav class="panel-nav" aria-label="Main navigation">
+              <a href="#work">Work</a><a href="#about">About</a
+              ><a href="#expertise">Expertise</a><a href="#contact">Contact</a>
+            </nav>
+            <div class="panel-lead">
+              <p>
+                I’m <em>Faithful.</em> I study <em>physics</em>, build
+                predictive models and robots.
+              </p>
+              <ul class="traits">
+                <li>Machine learning</li>
+                <li>Physics research</li>
+                <li>Robotics &amp; prototyping</li>
+              </ul>
+            </div>
+            <div class="panel-bottom">
+              <p class="eyebrow">Résumé</p>
+              <div class="cv-card">
+                <strong>Faithful Ajah</strong>
+                <p>Physics researcher &amp; data scientist</p>
+                <a class="pill dark" href="assets/Faithful-Ajah-CV.pdf" download
+                  >Download CV
+                  <span class="arrow" aria-hidden="true"
+                    ><svg
+                      class="icon-arrow"
+                      aria-hidden="true"
+                      focusable="false"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
+                      <path
+                        d="M12 3v18m-7-7 7 7 7-7"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      /></svg></span
+                ></a>
+              </div>
+              <a
+                class="eyebrow pdf"
+                href="assets/Faithful-Ajah-CV.pdf"
+                target="_blank"
+                rel="noopener"
+                >View PDF · 1 page</a
+              >
+            </div>
+          </aside>
+        </div>
+      </section>
+      <header class="sticky-nav">
+        <a class="wordmark" href="#home">Faithful</a>
+        <nav aria-label="Section navigation">
+          <a href="#research">Research</a><a href="#journal">Field notes</a>
+          <a href="#work">Work</a><a href="#about">About</a
+          ><a href="#expertise">Expertise</a><a href="#contact">Contact</a>
+        </nav>
+        <a class="pill orange" href="mailto:faithfulmiracleajah@gmail.com"
+          >Write to me
+          <span class="arrow" aria-hidden="true"
+            ><svg
+              class="icon-arrow"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+            >
+              <path
+                d="M5 19 19 5M6 5h13v13"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg></span
+        ></a>
+        <button
+          class="menu-button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        >
+          <i></i><i></i>
+        </button>
+      </header>
+      <section class="intro section" aria-labelledby="intro-title">
+        <h2 id="intro-title">
+          A good model starts with a good question.
+          <em>What can the data tell us?</em>
+        </h2>
+        <div class="photo-trail" aria-hidden="true"></div>
+        <div class="tool-cloud" aria-label="Tools">
+          <span>Python</span><span>SQL</span><span>Power BI</span
+          ><span>scikit-learn</span><span>Keras</span><span>Streamlit</span>
+        </div>
+        <div class="intro-grid">
+          <div>
+            <h3>What I do</h3>
+            <p>
+              I turn messy datasets into models people can use, from a film
+              recommendation to a demand forecast.
+            </p>
+          </div>
+          <div>
+            <h3>What I study</h3>
+            <p>
+              I study particle physics and the connections between quantum
+              computing and information. In my data work, I look for signals in
+              ratings, reviews, and other observations.
+            </p>
+          </div>
+          <div>
+            <h3>How I work</h3>
+            <p>
+              I work with engineers, analysts, and product teams to connect an
+              experiment to the decision it needs to support.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title">Selected work<sup>(03)</sup></h2>
+          <div>
+            <p>Three projects in recommendations, language, and prediction.</p>
+            <a class="underlink" href="https://github.com/sheidheda"
+              >Explore my GitHub</a
+            >
+          </div>
+        </div>
+        <div class="stack">
+          <article class="project">
+            <div class="project-copy">
+              <div class="meta">
+                <span>01 / 03</span><span>Machine learning</span>
+              </div>
+              <div class="project-main">
+                <h3>Movie recommender</h3>
+                <p class="subtitle">Personalised film discovery</p>
+                <p>
+                  Pick a movie and find five more to watch. The model learns
+                  from MovieLens ratings and serves its recommendations through
+                  an interactive Streamlit app.
+                </p>
+                <div class="tags">
+                  <span>Python</span><span>SVD</span><span>Streamlit</span>
+                </div>
+              </div>
+              <div class="project-end">
+                <div><strong>100K</strong><small>MovieLens ratings</small></div>
+                <a class="pill dark" href="work/movie-recommender/index.html"
+                  >View case study
+                  <span class="arrow" aria-hidden="true"
+                    ><svg
+                      class="icon-arrow"
+                      aria-hidden="true"
+                      focusable="false"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
+                      <path
+                        d="M5 19 19 5M6 5h13v13"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      /></svg></span
+                ></a>
+              </div>
+            </div>
+            <div class="cover">
+              <img
+                src="assets/movies.webp"
+                loading="lazy"
+                alt="Silver cinema reels and a loop of film on a teal surface"
+              />
+            </div>
+          </article>
+          <article class="project inverse">
+            <div class="project-copy">
+              <div class="meta">
+                <span>02 / 03</span><span>Predictive modelling</span>
+              </div>
+              <div class="project-main">
+                <h3>Predicting Reddit comments</h3>
+                <p class="subtitle">Understanding online conversation</p>
+                <p>
+                  Can a post’s title and subreddit predict how much discussion
+                  it will attract? A text-processing pipeline and a random
+                  forest classifier put that question to the test.
+                </p>
+                <div class="tags">
+                  <span>NLP</span><span>Random forest</span><span>Python</span>
+                </div>
+              </div>
+              <div class="project-end">
+                <div><strong>2</strong><small>Engagement classes</small></div>
+                <a class="pill" href="work/reddit-comments/index.html"
+                  >View case study
+                  <span class="arrow" aria-hidden="true"
+                    ><svg
+                      class="icon-arrow"
+                      aria-hidden="true"
+                      focusable="false"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
+                      <path
+                        d="M5 19 19 5M6 5h13v13"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      /></svg></span
+                ></a>
+              </div>
+            </div>
+            <div class="cover">
+              <img
+                src="assets/reddit.webp"
+                loading="lazy"
+                alt="Layered orange and apricot conversation bubbles"
+              />
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-copy">
+              <div class="meta">
+                <span>03 / 03</span><span>Language modelling</span>
+              </div>
+              <div class="project-main">
+                <h3>Sentiment analysis</h3>
+                <p class="subtitle">Reading between the reviews</p>
+                <p>
+                  Which words distinguish a positive film review from a negative
+                  one? A Bernoulli Naive Bayes model explores the language
+                  critics use on Rotten Tomatoes.
+                </p>
+                <div class="tags">
+                  <span>Text analysis</span><span>Naive Bayes</span
+                  ><span>scikit-learn</span>
+                </div>
+              </div>
+              <div class="project-end">
+                <div>
+                  <strong>NLP</strong><small>Movie review classification</small>
+                </div>
+                <a class="pill dark" href="work/sentiment-analysis/index.html"
+                  >View case study
+                  <span class="arrow" aria-hidden="true"
+                    ><svg
+                      class="icon-arrow"
+                      aria-hidden="true"
+                      focusable="false"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
+                      <path
+                        d="M5 19 19 5M6 5h13v13"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      /></svg></span
+                ></a>
+              </div>
+            </div>
+            <div class="cover">
+              <img
+                src="assets/reviews.webp"
+                loading="lazy"
+                alt="Film review cards with stars and a red editing pencil"
+              />
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="expertise" class="section expertise">
+        <div class="section-heading">
+          <h2>What I do well</h2>
+          <p>From the first pass through a dataset to a working application.</p>
+        </div>
+        <div class="expertise-layout">
+          <div class="skill-list">
+            <details open>
+              <summary><small>01</small>Predictive modelling</summary>
+              <p>
+                I use historical observations to forecast outcomes and test how
+                well a model performs on unseen data.
+              </p>
+            </details>
+            <details>
+              <summary><small>02</small>Recommender systems</summary>
+              <p>
+                I use ratings and user preferences to uncover patterns and
+                suggest relevant items.
+              </p>
+            </details>
+            <details>
+              <summary><small>03</small>Natural language processing</summary>
+              <p>
+                I turn reviews, titles, and other text into features for
+                sentiment and engagement models.
+              </p>
+            </details>
+            <details>
+              <summary>
+                <small>04</small>Data analysis &amp; visualisation
+              </summary>
+              <p>
+                I use SQL, Python, and Power BI to investigate trends and
+                explain findings to a team.
+              </p>
+            </details>
+            <details>
+              <summary><small>05</small>Applied AI</summary>
+              <p>
+                My work spans computer vision, intelligent monitoring, and
+                automation for real-world systems.
+              </p>
+            </details>
+          </div>
+          <figure class="expertise-figure">
+            <img
+              id="expertise-photo"
+              loading="lazy"
+              src="assets/reddit-features.png"
+              alt="Feature importance plotted by the Reddit classifier"
+            />
+            <figcaption id="expertise-caption">
+              Feature importance from the Reddit project notebook.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="section process">
+        <div class="section-heading">
+          <h2>From question to model</h2>
+          <p>How I approach a data science project.</p>
+        </div>
+        <div class="process-grid">
+          <div>
+            <img
+              class="process-photo"
+              loading="lazy"
+              src="assets/process-question.webp"
+              alt="Illustrative research desk with a notebook and pendulum apparatus"
+            /><small>01</small>
+            <h3>Frame the question</h3>
+            <p>
+              Identify the decision and what a useful prediction would tell us.
+            </p>
+          </div>
+          <div>
+            <small>02</small>
+            <h3>Explore the data</h3>
+            <p>
+              Examine the observations, check for gaps, and build a baseline.
+            </p>
+          </div>
+          <div>
+            <small>03</small>
+            <h3>Train and test</h3>
+            <p>
+              Compare models on held-out data and inspect where predictions go
+              wrong.
+            </p>
+          </div>
+          <div>
+            <img
+              class="process-photo"
+              loading="lazy"
+              src="assets/process-prototype.webp"
+              alt="Illustrative robotics prototype beside a scientific plot"
+            /><small>04</small>
+            <h3>Share the result</h3>
+            <p>
+              Turn the findings into a notebook, visualisation, or working
+              application.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="about section">
+        <div class="about-spread">
+          <figure class="about-photo">
+            <img
+              src="assets/about-faithful.webp"
+              loading="lazy"
+              alt="Faithful Ajah in a black hoodie, standing beside a Christmas tree"
+            />
+            <figcaption>Faithful Ajah · Personal photograph</figcaption>
+          </figure>
+          <div class="about-intro">
+            <p class="eyebrow">About me</p>
+            <h2>I’m Faithful.<br />Physics came first.</h2>
+            <p>
+              I study physics and work across AI and robotics research. After my
+              physics degree, I pursued particle physics research and became
+              interested in quantum computing and quantum information.
+            </p>
+            <p>
+              I build predictive models and enjoy building robots as a hands-on
+              way to explore sensing, control, and intelligent systems. Physics,
+              AI, and robotics research are the focus of my work. I also
+              contribute to classroom activities through AIR and SMAIR
+              Foundation.
+            </p>
+            <a
+              class="underlink"
+              href="https://www.bizcommunity.com/article/smair-foundation-and-faithful-ajah-building-a-legacy-for-nigerias-next-gen-innovators-181366a"
+              >Read my ALX profile</a
+            >
+          </div>
+        </div>
+        <section
+          id="research"
+          class="research-spread"
+          aria-labelledby="research-title"
+        >
+          <div>
+            <p class="eyebrow">Physics research</p>
+            <h2 id="research-title">From a measurement to a model.</h2>
+          </div>
+          <div class="research-copy">
+            <p>
+              In particle physics, the things you want to study are often too
+              small or too short-lived to see directly. You have to work
+              backwards from what an instrument can record.
+            </p>
+            <p>
+              That distinction between observation and inference follows me into
+              data science. A predicted rating, a measured signal, and the
+              explanation behind either one are three different things. I’m
+              interested in how we test the link between them.
+            </p>
+            <a class="underlink" href="notes/measurement/index.html"
+              >Read the research note</a
+            >
+          </div>
+        </section>
+        <section class="principles" aria-labelledby="principles-title">
+          <h3 id="principles-title">What I look for in an experiment</h3>
+          <div class="principle-grid">
+            <div>
+              <h4>A clear question</h4>
+              <p>What could we observe that would change our answer?</p>
+            </div>
+            <div>
+              <h4>A useful baseline</h4>
+              <p>How far can a simple explanation take us?</p>
+            </div>
+            <div>
+              <h4>An honest error</h4>
+              <p>Where does the prediction disagree with the measurement?</p>
+            </div>
+            <div>
+              <h4>A repeatable test</h4>
+              <p>Could someone else reproduce the result?</p>
+            </div>
+          </div>
+        </section>
+        <div class="resume">
+          <h3>My résumé</h3>
+          <div class="resume-grid">
+            <div class="resume-card">
+              <img
+                src="assets/headshot-avatar.webp"
+                width="68"
+                height="68"
+                alt=""
+              />
+              <h4>Faithful Ajah</h4>
+              <p>Physics researcher &amp; data scientist</p>
+              <a class="pill dark" href="assets/Faithful-Ajah-CV.pdf" download
+                >Download CV
+                <span class="arrow" aria-hidden="true"
+                  ><svg
+                    class="icon-arrow"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <path
+                      d="M12 3v18m-7-7 7 7 7-7"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    /></svg></span></a
+              ><a
+                class="underlink"
+                href="assets/Faithful-Ajah-CV.pdf"
+                target="_blank"
+                rel="noopener"
+                >View in browser</a
+              >
+            </div>
+            <div class="timeline">
+              <div>
+                <small>Education &amp; research</small>
+                <h4>Physics degree &amp; particle physics research</h4>
+                <p>
+                  My physics background led to further study of quantum physics
+                  and an interest in quantum computing.
+                </p>
+              </div>
+              <div>
+                <small>Robotics &amp; education</small>
+                <h4>Technology Integrations Manager, AIR Innovation Tech</h4>
+                <p>
+                  Working across robotics, applied AI, and technology
+                  integration, alongside AIR’s education and industry projects.
+                  <a
+                    class="text-link"
+                    href="https://www.airinnovation.tech/about"
+                    >Meet the AIR team.</a
+                  >
+                </p>
+              </div>
+              <div>
+                <small>From 2024</small>
+                <h4>Data scientist, AI Robotics Innovation Tech</h4>
+                <p>
+                  Applied AI research, computer vision, and automation across
+                  innovation projects.
+                </p>
+              </div>
+              <div>
+                <small>From 2023</small>
+                <h4>Data science intern, Sand Technologies</h4>
+                <p>
+                  Forecasting and optimisation with a cross-functional team of
+                  engineers, analysts, and product managers.
+                </p>
+              </div>
+              <div>
+                <small>2023–2024</small>
+                <h4>Data science student, ExploreAI</h4>
+                <p>Applied modelling, data preparation, and visualisation.</p>
+              </div>
+              <div>
+                <small>2021–2023</small>
+                <h4>Software engineering fellow, ALX Africa</h4>
+                <p>
+                  Built React components and collaborated on frontend
+                  performance and interface improvements.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<html>
-	<head>
-		<title>Faithful Ajah's web portfolio</title>
-		<link rel="shortcut icon" href="images/meFav.png" type="image/png">
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
-
-		<!-- Header -->
-			<div id="header">
-
-				<div class="top">
-
-					<!-- Logo -->
-						<div id="logo">
-							<span class="image avatar48"><img src="images/scrimba.jpg" alt="" /></span>
-							<h1 id="title">Faithful Ajah</h1>
-							<p>Front-End Web Developer</p>
-						</div>
-
-					<!-- Nav -->
-						<nav id="nav">
-							<ul>
-								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Intro</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Portfolio</span></a></li>
-								<li><a href="#about" id="about-link"><span class="icon solid fa-user">About Me</span></a></li>
-								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
-							</ul>
-						</nav>
-
-				</div>
-
-				<div class="bottom">
-
-					<!-- Social Icons -->
-					<ul class="icons">
-						<li><a href="https://twitter.com/Faithfulmyrakul" target="_blank"  class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://web.facebook.com/faithful.miracleajah" target="_blank" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-						<li><a href="https://wa.link/di3xxx" target="_blank"  class="icon brands fa-whatsapp"><span class="label">Whatsapp</span></a></li>
-						<li><a href="https://www.linkedin.com/in/faithful-ajah-125a80239" target="_blank"  class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
-						<li><a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox" target="_blank" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-
-				</div>
-
-			</div>
-
-		<!-- Main -->
-			<div id="main">
-
-				<!-- Intro -->
-					<section id="top" class="one dark cover">
-						<div class="container">
-
-							<header>
-								<h2 class="alt">Hi! I am <strong>Faithful</strong>, a Front-End Developer<br /></h2>
-								<p> I help designers, small agencies and businesses,<br />
-									bring their ideas to life.</p>
-							</header>
-
-							<footer>
-								<a href="#portfolio" class="button scrolly">Recent Work</a>
-							</footer>
-
-						</div>
-					</section>
-
-				<!-- Portfolio -->
-					<section id="portfolio" class="two">
-						<div class="container">
-
-							<header>
-								<h2>Portfolio</h2>
-							</header>
-
-							<p>Some of my  recent projects.</p>
-
-							<div class="row">
-								<div class="col-4 col-12-mobile">
-
-									<article class="item">
-										<a href="https://sheidheda.github.io/chaperone-wears/" target="_blank" class="image fit"><img src="images/chaperone.png" alt="" /></a>
-										<header>
-											<h3>Chaperone Wears website</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="https://sheidheda.github.io/MeeBakes/" target="_blank" class="image fit"><img src="images/bakes.png" alt="" /></a>
-										<header>
-											<h3>Mee's Bakes</h3>
-										</header>
-									</article>									
-								</div>
-								<div class="col-4 col-12-mobile">
-									
-
-									<article class="item">
-										<a href="#" class="image fit" ><img src="images/sleepy.png" alt="" /></a>
-										<header>
-											<h3>Sleepy app</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="https://netflix-clone-b7a92.web.app/" class="image fit" target="_blank"><img src="images/netflix.png" alt="" /></a>
-										<header>
-											<h3>Netflix Clone</h3>
-										</header>
-									</article>
-								</div>
-								<div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="https://miracleajah.netlify.app/" target="_blank" class="image fit"><img src="images/majaPortfolio.png" alt="" /></a>
-										<header>
-											<h3>Portfolio Site</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
-										<header>
-											<h3>Drumkit vanilla js</h3>
-										</header>
-									</article>
-								</div>
-							</div>
-
-						</div>
-					</section>
-
-				<!-- About Me -->
-					<section id="about" class="three">
-						<div class="container">
-
-							<header>
-								<h2>About Me</h2>
-							</header>
-
-							<a href="#" class="image featured"><img src="images/me2.jpg" alt="" /></a>
-
-							<h3>I am a Front-End/React.js Developer in Abuja, Nigeria.</h3>
-							<p>Powered by Figma, VS Code and Good music, i deliver work on time <br />
-								and on  a pocket friendly budget. I am very positive and highly motivated person
-								 with experience in building beautiful websites, web and mobile applications with a
-								 stronger focus on the frontend technologies.<br />
-								 Outside work I really enjoy cooking (pasta), playing video games, lifting heavy weights :).
-								</p>
-							<h3>Most used technologies</h3>
-							Html / Css / JavaScript / Jsx / React / Tailwind / Router / Git / Github / Figma / Framer / Bootstrap / Redux / Firebase /  
-
-						</div>
-					</section>
-
-				<!-- Contact -->
-					<section id="contact" class="four">
-						<div class="container">
-
-							<header>
-								<h2>Contact</h2>
-							</header>
-							<h3>Where to find me</h3>
-
-							<p>Do you have an interesting project I can help with? <br/> Feel free to reach
-							 out to me by using one of the following:</p>
-							<ul class="icons">
-								<li><a href="https://twitter.com/Faithfulmyrakul" target="_blank"  class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-								<li><a href="https://web.facebook.com/faithful.miracleajah" target="_blank" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-								<li><a href="https://wa.link/di3xxx" target="_blank"  class="icon brands fa-whatsapp"><span class="label">Whatsapp</span></a></li>
-								<li><a href="https://www.linkedin.com/in/faithful-ajah-125a80239" target="_blank"  class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
-								<li><a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox" target="_blank" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-							 <form onsubmit="sendEmail(); reset(); return false; ">
-								<div class="row">
-									<div class="col-6 col-12-mobile"><input type="text" name="name" placeholder="Name" /></div>
-									<div class="col-6 col-12-mobile"><input type="text" name="email" placeholder="Email" id="email" /></div>
-									<div class="col-12">
-										<textarea name="message" placeholder="Message"></textarea>
-									</div>
-									<div class="col-12">
-										<button type="submit">Submit</button>
-									</div>
-								</div>
-							</form> 
-
-						</div>
-					</section>
-
-			</div>
-
-		<!-- Footer -->
-			<div id="footer">
-
-				<!-- Copyright -->
-					<ul class="copyright">
-						<li>&copy; Faithful Ajah 2022. All rights reserved.</li>
-					</ul>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-			
-
-	</body>
+      <section
+        class="section behind"
+        id="behind"
+        aria-labelledby="behind-title"
+      >
+        <div class="section-heading">
+          <h2 id="behind-title">Behind the work</h2>
+          <p>
+            A look inside the classrooms and competitions where AIR and SMAIR
+            students put their ideas to the test.
+          </p>
+        </div>
+        <div class="documentary-grid">
+          <figure>
+            <img
+              src="assets/air-learning.webp"
+              alt="A mentor and learner working together on a laptop"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>At the keyboard</strong>A learner and mentor work through
+              a program together.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/air-community.webp"
+              alt="A group of young makers holding a robot they assembled"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>On the workbench</strong>Young makers share a robot they
+              built together.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/air-challenge.webp"
+              alt="The SMAIR robotics team at the Nigerian youth challenge"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>On the competition floor</strong>The SMAIR team at the
+              Robotics for Good Youth Challenge Nigeria, 2026.
+            </figcaption>
+          </figure>
+        </div>
+        <p class="photo-credit">
+          Photography from
+          <a href="https://www.airinnovation.tech/about">AIR Innovation Tech</a
+          >.
+        </p>
+      </section>
+      <section
+        class="section advocacy"
+        id="advocacy"
+        aria-labelledby="goals-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SDG advocacy</p>
+            <h2 id="goals-title">Education &amp; innovation.</h2>
+          </div>
+          <p>
+            I advocate for two Sustainable Development Goals that meet in a
+            robotics classroom. One is about who gets to learn. The other is
+            about what they have the tools to build.
+          </p>
+        </div>
+        <div class="goal-grid">
+          <article class="goal education">
+            <p class="eyebrow">SDG 4</p>
+            <h3>Quality education</h3>
+            <p>
+              A child should be able to try programming a robot before deciding
+              whether engineering is for them. Through SMAIR Foundation, I
+              support hands-on AI, coding, and robotics learning for young
+              people in Nigeria.
+            </p>
+            <div>
+              <a href="https://smairfoundation.com/"
+                >Explore SMAIR’s programmes</a
+              ><a href="https://sdgs.un.org/goals/goal4">UN Goal 4</a>
+            </div>
+          </article>
+          <article class="goal industry">
+            <p class="eyebrow">SDG 9</p>
+            <h3>Industry, innovation and infrastructure</h3>
+            <p>
+              A working prototype needs components, a space to test it, and
+              people who can help when it fails. AIR’s robotics kits, school
+              labs, and engineering partnerships are where this goal connects to
+              my work.
+            </p>
+            <div>
+              <a href="https://www.airinnovation.tech/about"
+                >Explore AIR’s work</a
+              ><a href="https://sdgs.un.org/goals/goal9">UN Goal 9</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section
+        class="section journal"
+        id="journal"
+        aria-labelledby="journal-title"
+      >
+        <div class="section-heading">
+          <h2 id="journal-title">Field notes</h2>
+          <p>
+            Short reads on physics, AI, robotics, and the questions that connect
+            them.
+          </p>
+        </div>
+        <div class="journal-list">
+          <a class="journal-entry" href="notes/measurement/index.html"
+            ><span class="eyebrow">Physics · Research note</span>
+            <div>
+              <h3>What did the instrument actually measure?</h3>
+              <p>
+                A pendulum, a stopwatch, and the assumptions between a reading
+                and a result.
+              </p>
+            </div>
+            <span class="journal-arrow" aria-hidden="true"
+              ><svg
+                class="icon-arrow"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5 19 19 5M6 5h13v13"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg></span
+          ></a>
+          <a class="journal-entry" href="notes/robotics/index.html"
+            ><span class="eyebrow">Education · Field note</span>
+            <div>
+              <h3>When the robot veers left</h3>
+              <p>
+                One small fault can open up a whole lesson in how to test an
+                idea.
+              </p>
+            </div>
+            <span class="journal-arrow" aria-hidden="true"
+              ><svg
+                class="icon-arrow"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5 19 19 5M6 5h13v13"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg></span
+          ></a>
+          <a
+            class="journal-entry"
+            href="https://www.bizcommunity.com/article/smair-foundation-and-faithful-ajah-building-a-legacy-for-nigerias-next-gen-innovators-181366a"
+            ><span class="eyebrow">In the press · ALX</span>
+            <div>
+              <h3>From particle physics to robotics</h3>
+              <p>
+                ALX profiles my journey from studying physics to helping young
+                innovators build through SMAIR.
+              </p>
+            </div>
+            <span class="journal-arrow" aria-hidden="true"
+              ><svg
+                class="icon-arrow"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5 19 19 5M6 5h13v13"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg></span
+          ></a>
+        </div>
+      </section>
+      <section class="section questions">
+        <div>
+          <h2>Questions,<br />answered.</h2>
+          <a class="underlink" href="mailto:faithfulmiracleajah@gmail.com"
+            >Write to me</a
+          >
+        </div>
+        <div class="qa">
+          <details>
+            <summary>Where can I explore your code?</summary>
+            <p>
+              My project repositories include notebooks, model descriptions, and
+              setup instructions.
+              <a href="https://github.com/sheidheda"
+                >Visit my GitHub profile.</a
+              >
+            </p>
+          </details>
+          <details>
+            <summary>How does the movie recommender work?</summary>
+            <p>
+              It learns from MovieLens ratings and suggests five films based on
+              your selection.
+              <a href="work/movie-recommender/index.html"
+                >Read the case study.</a
+              >
+            </p>
+          </details>
+          <details>
+            <summary>How can we work together?</summary>
+            <p>
+              Email me with the question you’re trying to answer, the data you
+              have, and what you hope to build.
+              <a href="mailto:faithfulmiracleajah@gmail.com">Get in touch.</a>
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="contact" class="contact section">
+        <div>
+          <h2>Have a question<br />worth exploring?</h2>
+          <a
+            class="pill dark contact-cta"
+            href="mailto:faithfulmiracleajah@gmail.com"
+            >Write to me
+            <span class="arrow" aria-hidden="true"
+              ><svg
+                class="icon-arrow"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5 19 19 5M6 5h13v13"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg></span
+          ></a>
+        </div>
+        <img
+          class="contact-face"
+          src="assets/hero-portrait.webp"
+          width="1402"
+          height="1122"
+          loading="lazy"
+          alt=""
+        />
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <div>
+          <p class="eyebrow">Say hello</p>
+          <a class="email" href="mailto:faithfulmiracleajah@gmail.com"
+            >faithfulmiracleajah@gmail.com</a
+          >
+        </div>
+        <div>
+          <p class="eyebrow">Site</p>
+          <a href="#work">Work</a><a href="#about">About</a
+          ><a href="#research">Research</a><a href="#advocacy">SDG advocacy</a
+          ><a href="#journal">Field notes</a>
+        </div>
+        <div>
+          <p class="eyebrow">Follow</p>
+          <a href="https://www.linkedin.com/in/faithful-ajah/">LinkedIn</a
+          ><a href="https://github.com/sheidheda">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-name" aria-hidden="true">
+        <svg viewBox="0 -78 291 81" focusable="false">
+          <text x="0" y="0">Faithful</text>
+        </svg>
+      </div>
+      <div class="colophon">
+        <span>© Faithful Ajah · Physics, data science &amp; robotics</span
+        ><a href="#home"
+          >Back to top
+          <svg
+            class="icon-arrow"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+            fill="none"
+          >
+            <path
+              d="M12 21V3m-7 7 7-7 7 7"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            /></svg
+        ></a>
+      </div>
+    </footer>
+    <dialog id="mobile-menu">
+      <div class="menu-top">
+        <b>Faithful</b><button aria-label="Close navigation">×</button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <a href="#work">Work</a><a href="#about">About</a
+        ><a href="#research">Research</a><a href="#advocacy">SDG advocacy</a
+        ><a href="#journal">Field notes</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="menu-mail" href="mailto:faithfulmiracleajah@gmail.com"
+        >faithfulmiracleajah@gmail.com</a
+      >
+    </dialog>
+  </body>
 </html>

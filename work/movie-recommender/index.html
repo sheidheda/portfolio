@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movie recommender — Faithful Ajah</title>
+    <meta
+      name="description"
+      content="This Streamlit application uses patterns in MovieLens ratings to suggest films. It connects a recommendation model to a small interface where visitors can explore five suggestions at a time."
+    />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="icon" href="../../assets/headshot-avatar.webp" />
+  </head>
+  <body class="case-page">
+    <a class="skip" href="#case">Skip to project</a>
+    <header class="case-nav">
+      <a class="wordmark" href="../../index.html">Faithful</a
+      ><a class="underlink" href="../../index.html#work">All work</a>
+    </header>
+    <main id="case">
+      <section class="case-hero">
+        <div class="case-title">
+          <p class="eyebrow">Machine learning · Project 01</p>
+          <h1>Movie recommender</h1>
+          <p>What should I watch next?</p>
+          <a
+            class="pill dark"
+            href="https://github.com/sheidheda/movie-recommender"
+            >View source
+            <span class="arrow" aria-hidden="true"
+              ><svg
+                class="icon-arrow"
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5 19 19 5M6 5h13v13"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg></span
+          ></a>
+        </div>
+        <img src="../../assets/movies.webp" alt="" />
+      </section>
+      <div class="case-story">
+        <h2>Overview</h2>
+        <p class="case-overview">
+          This Streamlit application uses patterns in MovieLens ratings to
+          suggest films. It connects a recommendation model to a small interface
+          where visitors can explore five suggestions at a time.
+        </p>
+        <div class="case-chapters">
+          <section>
+            <h3>Film ratings</h3>
+            <p>
+              The MovieLens 100K dataset records user preferences as ratings.
+              Each observation connects a viewer to a film, giving the model
+              examples of what people with similar tastes enjoyed.
+            </p>
+          </section>
+          <section>
+            <h3>Learning a preference</h3>
+            <p>
+              Singular value decomposition represents films and viewers in a
+              shared space. The resulting model can estimate preferences for
+              films a viewer has yet to rate.
+            </p>
+          </section>
+          <section>
+            <h3>From model to app</h3>
+            <p>
+              A Streamlit interface turns a movie selection into five
+              recommendations. TMDb supplies film details and poster images. The
+              repository includes the application and local setup instructions.
+            </p>
+          </section>
+        </div>
+      </div>
+      <section class="case-next">
+        <p class="eyebrow">Next project</p>
+        <a href="../reddit-comments/index.html"
+          >Predicting Reddit comments
+          <span aria-hidden="true"
+            ><svg
+              class="icon-arrow"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 24 24"
+              fill="none"
+            >
+              <path
+                d="M5 19 19 5M6 5h13v13"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg></span
+        ></a>
+      </section>
+    </main>
+    <footer class="case-footer">
+      <a class="wordmark" href="../../index.html">Faithful Ajah</a
+      ><a class="underlink" href="mailto:faithfulmiracleajah@gmail.com"
+        >Get in touch</a
+      >
+    </footer>
+  </body>
+</html>
