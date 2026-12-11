@@ -1964,3 +1964,6 @@ figcaption,
     display: none;
   }
 }
+
+.panel-lead p { font-size: clamp(28px, 2.3vw, 40px); }
+@media (max-width: 640px) { .panel-lead p { font-size: 30px; } }
